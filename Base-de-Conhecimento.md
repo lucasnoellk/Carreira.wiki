@@ -6,4 +6,4 @@
 - <a href ="https://boranatech.com.br/"> Bora na Tech
 
 ## Documentação
-- <a href ="https://devdocs.io/">Documentaão de Tecnologias 
+- <a href ="https://devdocs.io/">Documentão de Tecnologias 
